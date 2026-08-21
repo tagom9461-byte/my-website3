@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>김지빈 포트폴리오</title>
+
+    <link rel="stylesheet" href="./css/common.css" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/main_style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <h1>
+                <!-- 이름 -->
+                <a href="#home">김지빈 Portfolio</a>
+            </h1>
+
+            <nav>
+                <button type="button" class="ham-btn" aria-label="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="gnb">
+                    <li class="on"><a href="#home">home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#design">design</a></li>
+                    <li><a href="#web">web</a></li>
+                    <li><a href="#video">video</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+
+                <div class="nav-bg"></div>
+            </nav>
+
+            <button type="button" class="dark" aria-label="다크모드 전환">
+                <span class="sun">
+                    <i class="moon"></i>
+                </span>
+                <span class="cloud">
+                    <i class="left"></i>
+                    <i class="right"></i>
+                </span>
+            </button>
+        </header>
+
+        <main>
+            <!-- HOME -->
+            <section id="home" class="on">
+                <div class="section-inner home-inner">
+                    <p class="home-label">STUDENT PORTFOLIO</p>
+
+                    <!-- 수정 : 메인 타이틀 -->
+                    <h2>김지빈의 포트폴리오</h2>
+
+                    <!-- 수정 : 한 줄 소개 -->
+                    <p class="sub-title">사용자 입장에서 생각하는 웹디자이너 · 웹퍼블리셔 · 영상디자이너</p>
+
+                    <div class="home-btns">
+                        <a href="#design" class="btn">View Design</a>
+                        <a href="#web" class="btn btn-line">View Web</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about">
+                <div class="section-inner">
+                    <div class="title">
+                        <h2>about</h2>
+                        <!-- 수정 : 부제 -->
+                        <p class="sub-title">기획부터 디자인, 퍼블리싱, 영상 편집까지 고민하는 디자이너</p>
+                    </div>
+
+                    <div class="about-cont contents">
+                        <div class="about-text">
+                            <span class="about-tag">ABOUT ME</span>
+
+                            <!-- 수정 : 자기소개 제목 -->
+                            <h3>안녕하세요.<br>성장하는 디자이너 김지빈입니다.</h3>
+
+                            <!-- 수정 : 자기소개 문단 -->
+                            <p>
+                                저는 사용자가 보기 편한 화면과 깔끔한 구성을 중요하게 생각합니다.
+                                디자인 결과물뿐 아니라 웹에서 실제로 구현되는 과정과 영상 콘텐츠의 흐름까지 이해하며,
+                                더 나은 사용자 경험을 만들기 위해 꾸준히 공부하고 있습니다.
+                            </p>
+                        </div>
+
+                        <div class="about-info">
+                            <div class="info-box">
+                                <h4>profile</h4>
+                                <ul>
+                                    <li><strong>이름</strong><span>김지빈</span></li>
+                                    <li><strong>과정</strong><span>ai 영상편집 디지털광고 콘텐츠 제작</span></li>
+                                    <li><strong>희망분야</strong><span>웹디자인 / 웹퍼블리싱 / 영상편집</span></li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box">
+                                <h4>tools</h4>
+                                <ul>
+                                    <li><strong>디자인</strong><span>Photoshop, Illustrator, Figma</span></li>
+                                    <li><strong>웹</strong><span>HTML, CSS, jQuery</span></li>
+                                    <li><strong>영상</strong><span>Premiere Pro, After Effects</span></li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box">
+                                <h4>strength</h4>
+                                <ul>
+                                    <li><strong>강점 1</strong><span>깔끔한 레이아웃 구성</span></li>
+                                    <li><strong>강점 2</strong><span>색상과 타이포 정리</span></li>
+                                    <li><strong>강점 3</strong><span>사용자 중심의 화면 설계</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DESIGN -->
+            <section id="design">
+                <div class="section-inner">
+                    <div class="title">
+                        <h2>design</h2>
+                        <p class="sub-title">시각 디자인 작업물</p>
+                    </div>
+
+                    <div class="portfolio-cont contents">
+                        <!-- 수정 : 디자인 작업 1 -->
+                        <div class="portfolio-item">
+                            <div class="thumb">
+                                <img src="./images/Horizontal.jpg" alt="브랜드 배너 디자인 대표 이미지">
+                            </div>
+                            <div class="portfolio-text">
+                                <h3>브랜드 배너 디자인</h3>
+                                <p>프로모션 배너와 SNS 홍보용 비주얼 디자인</p>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="design-modal-1">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 수정 : 디자인 작업 2 -->
+                        <div class="portfolio-item">
+                            <div class="thumb">
+                                <img src="./images/카드뉴스_01.jpg" alt="카드뉴스 디자인 대표 이미지">
+                            </div>
+                            <div class="portfolio-text">
+                                <h3>카드뉴스 디자인</h3>
+                                <p>정보 전달을 위한 카드뉴스 콘텐츠 제작</p>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="design-modal-2">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 수정 : 디자인 작업 3 -->
+                        <div class="portfolio-item">
+                            <div class="thumb"><img src="./images/Artboard 1 copy 2-80.jpg" alt="영화 포스터 디자인 대표 이미지"></div>
+                            <div class="portfolio-text">
+                                <h3>영화 포스터 디자인</h3>
+                                <p>영화 홍보를 위한 포스터 레이아웃 제작</p>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="design-modal-3">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 디자인 작업 4 -->
+                        <div class="portfolio-item">
+                            <div class="thumb">
+                                <img src="./images/썸데이과제_포토샵.jpg" alt="각종 포스터 디자인 대표 이미지">
+                            </div>
+
+                            <div class="portfolio-text">
+                                <h3>각종 포스터 디자인</h3>
+                                <p>다양한 주제와 분위기에 맞춰 제작한 포스터 디자인</p>
+
+                                <div class="link-group">
+                                    <button
+                                        type="button"
+                                        class="modal-open-btn"
+                                        data-modal="design-modal-4"
+            >
+                View Details
+            </button>
+        </div>
+    </div>
+</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WEB -->
+            <section id="web">
+                <div class="section-inner">
+                    <div class="title">
+                        <h2>web</h2>
+                        <p class="sub-title">웹사이트 제작 작업물</p>
+                    </div>
+
+                    <div class="web-list contents">
+                        <!-- 수정 : 웹 작업 1 -->
+                        <article class="web-item">
+                            <div class="web-thumb"><img src="./images/web-page-01.png" alt="AI 여행 가이드 웹사이트 대표 화면"></div>
+                            <div class="web-info">
+                                <h3>AI 여행 가이드 서치 웹사이트 디자인</h3>
+                                <p>AI를 활용한 여행 가이드를 검색하는 프로젝트입니다.</p>
+                                <ul>
+                                    <li><strong>기간</strong> 2026.03</li>
+                                    <li><strong>기여도</strong> 100%</li>
+                                    <li><strong>툴</strong> Photoshop, HTML, CSS, jQuery</li>
+                                </ul>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="web-modal-1">View Details</button>
+                                    <!-- 수정 : 실제 주소 -->
+                                    <a href="https://tagom9461-byte.github.io/my-website/" target="_blank">Visit Website</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 수정 : 웹 작업 2 -->
+                        <article class="web-item">
+                            <div class="web-thumb"><img src="./images/web-page-02.png" alt="캠핑 정보 웹사이트 대표 화면"></div>
+                            <div class="web-info">
+                                <h3>캠핑 관련 정보 사이트 디자인</h3>
+                                <p>JS를 사용하지 않고 오로지 CSS만을 활용하여 제작한 작업입니다.</p>
+                                <ul>
+                                    <li><strong>기간</strong> 2026.03</li>
+                                    <li><strong>기여도</strong> 100%</li>
+                                    <li><strong>툴</strong> Figma, HTML, CSS</li>
+                                </ul>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="web-modal-2">View Details</button>
+                                    <!-- 수정 : 실제 주소 -->
+                                    <a href="https://tagom9461-byte.github.io/my-website2/" target="_blank">Visit Website</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIDEO -->
+            <section id="video">
+                <div class="section-inner">
+                    <div class="title">
+                        <h2>video</h2>
+                        <p class="sub-title">ai 영상 제작 및 편집 작업물</p>
+                    </div>
+
+                    <div class="video-list contents">
+                        <!-- 수정 : 영상 작업 1 -->
+                        <article class="video-item">
+                            <div class="video-thumb"><img src="./images/video-poster-01.jpg" alt="브랜드 홍보 영상 1 대표 이미지"></div>
+                            <div class="video-info">
+                                <h3>브랜드 홍보 영상-1</h3>
+                                <p>브랜드 컨셉에 맞는 분위기를 기획하고 AI를 활용하여 컷 편집, 자막, 배경음악을 활용해 제작한 홍보 영상입니다.</p>
+                                <ul>
+                                    <li><strong>기간</strong> 2026.03</li>
+                                    <li><strong>기여도</strong> 100%</li>
+                                    <li><strong>툴</strong> Premiere Pro, After Effects</li>
+                                </ul>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="video-modal-1">View Details</button>
+                                    <!-- 수정 : 유튜브/영상 주소 -->
+                                    <a href="https://youtu.be/CCH59WFlLcc" target="_blank">Watch Video</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 수정 : 영상 작업 2 -->
+                        <article class="video-item">
+                            <div class="video-thumb"><img src="./images/video-poster-02.jpg" alt="브랜드 홍보 영상 2 대표 이미지"></div>
+                            <div class="video-info">
+                                <h3>브랜드 홍보 영상-2</h3>
+                                <p>모종의 브렌드를 상상하여 AI를 활용하여 맞춤 제작한 영상입니다.</p>
+                                <ul>
+                                    <li><strong>기간</strong> 2026.03</li>
+                                    <li><strong>기여도</strong> 100%</li>
+                                    <li><strong>툴</strong> Premiere Pro, Photoshop</li>
+                                </ul>
+
+                                <div class="link-group">
+                                    <button type="button" class="modal-open-btn" data-modal="video-modal-2">View Details</button>
+                                    <!-- 수정 : 유튜브/영상 주소 -->
+                                    <a href="https://youtu.be/wOoIUcaZM6Y" target="_blank">Watch Video</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact">
+                <div class="section-inner">
+                    <div class="title">
+                        <h2>contact</h2>
+                        <p class="sub-title">감사합니다. 연락은 아래로 부탁드립니다.</p>
+                    </div>
+
+                    <div class="contact-box contents">
+                        <ul>
+                            <!-- 수정 : 연락처 -->
+                            <li><strong>name</strong> 김지빈</li>
+                            <li><strong>email</strong> wlqls9461@gmail.con / wlqls6694@naver.com</li>
+                            <li><strong>phone</strong> 010-2318-6456</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <!-- 수정 : 이름 -->
+            <p>© 2026 김지빈 Portfolio. All Rights Reserved.</p>
+        </footer>
+
+        <!-- MODALS -->
+        <div id="modals">
+            <!-- DESIGN -->
+            <div class="modal" id="design-modal-1">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    
+                    <h3>브랜드 로고 디자인</h3>
+                    <p>브랜드 가치를 시각적으로 나타내는 로고를 제작한 작업입니다.</p>
+                    <div class="modal-thumb"><img src="./images/Horizontal.jpg" alt="로고 디자인"></div>
+                </div>
+            </div>
+
+            <div class="modal" id="design-modal-2">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>카드뉴스 디자인</h3>
+                    <p>정보 전달을 쉽게 하기 위해 카드뉴스 형식으로 시각 정리를 진행한 작업입니다.</p>
+                    <div class="modal-thumb">
+                        <img class="active" src="./images/카드뉴스_01.jpg" alt="카드뉴스 1">
+                        <img src="./images/Artboard_2.png" alt="카드뉴스 2">
+                        <img src="./images/Artboard_3.png" alt="카드뉴스 3">
+                        <img src="./images/Artboard_4.png" alt="카드뉴스 4">
+                        <img src="./images/카드뉴스_05.jpg" alt="카드뉴스 5">
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal" id="design-modal-3">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>영화 포스터 디자인</h3>
+                    <p>주제에 맞는 분위기와 정보 전달을 고려하여 제작한 포스터입니다.</p>
+                    <div class="modal-thumb">
+                        <img class="active" src="./images/Artboard 1-80.jpg" alt="1">
+                        <img src="./images/Artboard 1 copy-80.jpg" alt="1">
+                        <img src="./images/Artboard 1 copy 2-80.jpg" alt="1">
+                        <img src="./images/우주3.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal" id="design-modal-4">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>각종 포스터 디자인</h3>
+                    <p>여러 주제에 맞는 분위기와 정보 전달을 고려하여 제작한 각종 포스터입니다.</p>
+                    <div class="modal-thumb">
+
+                        <img class="active" src="./images/썸데이과제_포토샵.jpg" alt="1">
+                        <img src="./images/모코코_카드이미지.jpg" alt="1">
+                        <img src="./images/향수_목업적용.jpg" alt="1">
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- WEB -->
+            <div class="modal" id="web-modal-1">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>부산관련 AI 여행 가이드 웹사이트</h3>
+                    <p>AI 여행 가이드를 목적으로 HTML/CSS/JS로 퍼블리싱한 웹사이트 작업입니다.</p>
+                    <div class="modal-thumb web-page-image"><img src="./images/web-page-01.png" alt="AI 여행 가이드 웹사이트 전체 화면"></div>
+                </div>
+            </div>
+
+            <div class="modal" id="web-modal-2">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>캠핑 관련 정보 사이트 디자인</h3>
+                    <p>CSS만으로 애니메이션을 적용한 웹사이트 작업입니다.</p>
+                    <div class="modal-thumb web-page-image"><img src="./images/web-page-02.png" alt="캠핑 정보 웹사이트 전체 화면"></div>
+                </div>
+            </div>
+
+            <!-- VIDEO -->
+            <div class="modal" id="video-modal-1">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>브랜드 홍보 영상-1</h3>
+                    <p>브랜드 컨셉에 맞는 분위기를 기획하고 컷 편집, 자막, 배경음악을 활용해 제작한 영상입니다.</p>
+                    <div class="modal-thumb">영상 작업 이미지 영역</div>
+                </div>
+            </div>
+
+            <div class="modal" id="video-modal-2">
+                <div class="modal-cont">
+                    <button type="button" class="close" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+                    <h3>브랜드 홍보 영상-2</h3>
+                    <p>모종의 브렌드를 상상하여 AI를 활용하여 맞춤 제작한 영상입니다.</p>
+                    <div class="modal-thumb">영상 작업 이미지 영역</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./script/script.js"></script>
+</body>
+</html>
